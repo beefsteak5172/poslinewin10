@@ -18,7 +18,7 @@ posline_all_v48 — 一包全掌握
   - README.txt 放在解壓後的套件根目錄，與 GAS_後端、POS_店內使用、posline-main 同一層。
   - GitHub Pages 請上傳 posline-main 資料夾「裡面的全部內容」到儲存庫根目錄。
   - QR 圖在 GitHub 儲存庫中的位置必須是 img/qrBeef.jpg。
-    網址：https://beefsteak5172.github.io/posline/img/qrBeef.jpg
+    網址：https://beefsteak5172.github.io/poslinewin10/img/qrBeef.jpg
   - 不要只部署 ZIP 外層散裝的 HTML/JS；完整網站頁面在 posline-main 資料夾。
   - 發布順序：先更新並部署 GAS，再更新 GitHub Pages；新版點餐頁的送單去重需搭配新版 GAS。
   - 更新前先備份 POS 資料。更新後重新登入店內看板，並實際測試一張測試單及備份還原流程。
